@@ -39,3 +39,17 @@ git branch
 data 
 git branch 
 git branch -D data 
+yum install git -y 
+ls -a 
+git status 
+git log
+touch python1 python2 python3 
+ls
+git add *
+git status 
+git commit -m "python code" .
+ls -l
+git log
+git remote add origin https://github.com/Satya980617/python_git.git
+git remote -v
+git push -u origin --all
